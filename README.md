@@ -13,7 +13,7 @@ The operator sets targets, the PPC turns them into setpoints for every device an
 
 
 ## Solutions
-How the solutions of this repository work together. Details are in the [Solution Landscape](./Docs/02-Architect/SolutionLandscape.md).
+How the core solutions of this repository work together. Details are in the [Solution Landscape](./Docs/02-Architect/SolutionLandscape.md).
 
 ![PPC Solution Landscape](./Docs/Assets/Diagrams/PPC%20Solution%20Landscape.drawio.svg)
 
@@ -28,6 +28,9 @@ How the solutions of this repository work together. Details are in the [Solution
 | [Device Simulator](./paskalON.DeviceSimulator/README.md) | Simulated devices for development and test. |
 | [Client Data](./paskalON.ClientData/README.md) | Loads client or sample data into the microservice databases. |
 
+
+## System Deployment
+How the system of this repository could be deployed are in the details [System Deployment](./Docs/02-Architect/SystemDeployment.md)
 
 ## Libraries
 
